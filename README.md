@@ -26,7 +26,7 @@ Streamlit Dashboard
 
 Clone the repository:
 
-git clone [https://github.com/username/books-data-pipeline.git](https://github.com/sanvif-dot/books-data-pipeline-scraping.git)
+git clone https://github.com/sanvif-dot/books-data-pipeline-scraping.git
 
 Move into the project directory:
 
