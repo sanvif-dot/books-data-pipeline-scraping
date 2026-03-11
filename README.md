@@ -45,20 +45,24 @@ Output file:
 datalake/bronze/books_raw.csv
 This dataset contains raw scraped data directly from the website.
 
-2. Transform the Data
+## website for scrap
+<img width="2375" height="1634" alt="image" src="https://github.com/user-attachments/assets/a9abef14-213f-4e01-a1b5-e32a4bbcf519" />
+
+
+3. Transform the Data
 Run the transformation process using Pandas.
 python transform/transform_books.py
 Output files:
 datalake/silver/books_clean.csv
 datalake/gold/books_summary.csv
 
-3. Load Data into the Data Warehouse
+4. Load Data into the Data Warehouse
 Load the cleaned dataset into a SQLite database.
 python warehouse/load_to_db.py
 Output database:
 books.db
 
-4. Run the Dashboard
+5. Run the Dashboard
 Start the Streamlit dashboard:
 streamlit run dashboard/app.py
 The dashboard will open automatically in your browser:
@@ -126,17 +130,26 @@ Displays high-level metrics:
 - Average book price
 - Average rating
 
+  <img width="1378" height="196" alt="image" src="https://github.com/user-attachments/assets/1b32a3e9-03f3-4620-9eb2-9be828c94a1f" />
+
+
 2. Price Distribution
 A chart showing the distribution of book prices.
 Insights:
 - Price range of books
 - Price patterns
 
+<img width="1555" height="830" alt="image" src="https://github.com/user-attachments/assets/ee5e1d4c-dce8-4c16-b285-09a6663cb691" />
+
+
 3. Books by Rating
 Displays the number of books per rating.
 Insights:
 - Distribution of book quality
 - Popular rating levels
+
+<img width="1507" height="858" alt="image" src="https://github.com/user-attachments/assets/7fde7b48-d697-4d58-b64f-d7900eb9d981" />
+
 
 4. Interactive Filter
 Users can filter books by:
@@ -145,11 +158,17 @@ Purpose:
 - Interactive data exploration
 - Identify highly rated books
 
+<img width="1555" height="1203" alt="image" src="https://github.com/user-attachments/assets/793874f7-e488-4d46-977e-0f04be306360" />
+
+
 5. Top Expensive Books
 Displays the 10 most expensive books in the dataset.
 Insights:
 - Premium book pricing
 - Price outliers
+
+<img width="1468" height="905" alt="image" src="https://github.com/user-attachments/assets/30f79297-af77-4d44-b656-a8fa815293e3" />
+
 
 # Insights From the Dataset
 Possible insights include:
